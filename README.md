@@ -38,7 +38,7 @@ pip install -r requirements.txt
 
 fake-news-detector/
 │
-├── app.py
+├── new.ipynb
 ├── README.md
 ├── requirements.txt
 └── train.tsv
