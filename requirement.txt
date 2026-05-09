@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+scipy
+nltk
+transformers
+torch
+shap
+lime
+streamlit
+wordcloud
+seaborn
+matplotlib
+datasets
+imbalanced-learn
